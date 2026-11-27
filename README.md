@@ -1,7 +1,6 @@
 # http-cassette
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-http-cassette)](https://pypi.org/project/trysac-http-cassette/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-http-cassette)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u060-http-cassette/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u060-http-cassette/actions/workflows/ci.yml)
 
 Record and replay HTTP interactions through an injectable transport, redacting credentials in headers, URLs, JSON and form bodies before disk
@@ -26,10 +25,12 @@ and path segments. See [security](docs/SECURITY.md).
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-http-cassette
+pip install "git+https://github.com/Trysac/u060-http-cassette"
 # or
-uv add trysac-http-cassette
+uv add "git+https://github.com/Trysac/u060-http-cassette"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
